@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GerakAktif - Pusat Olahraga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav>
+    <div class="wrapper">
+        <div class="logo"><a href="#home">GerakAktif</a></div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="hamburger">&#9776;</label>
+        <div class="menu">
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#olahraga">Cabang Olahraga</a></li>
+                <li><a href="#pelatih">Pelatih</a></li>
+                <li><a href="#daftar">Booking</a></li>
+                <li><a href="#testimoni">Testimoni</a></li>
+                <li><a href="#kontak">Hubungi Kami</a></li>
+                <li><a href="#daftar" class="order">Daftar Sekarang</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="wrapper">
+    <section id="home">
+        <div class="kolom">
+            <h2>Bergerak Setiap Hari, Hidup Lebih Bertenaga</h2>
+            <p class="deskripsi">
+                Dari lapangan futsal sampai kolam renang, GerakAktif menyediakan fasilitas lengkap
+                dan pelatih berpengalaman untuk semua usia. Pilih cabang olahraga favoritmu,
+                booking jadwalnya, dan mulai bergerak hari ini.
+            </p>
+            <a href="#daftar" class="reservasi">Booking Sekarang</a>
+        </div>
+        <img src="banner.jpeg" alt="Suasana olahraga di GerakAktif" class="gambar">
+    </section>
+</div>
+
+
+<section class="keunggulan">
+    <div class="container keunggulan-grid">
+        <div class="angka"><strong>8</strong><span>Cabang olahraga</span></div>
+        <div class="angka"><strong>20+</strong><span>Pelatih bersertifikat</span></div>
+        <div class="angka"><strong>1.500</strong><span>Anggota aktif</span></div>
+        <div class="angka"><strong>06.00</strong><span>Buka mulai pagi</span></div>
+    </div>
+</section>
+
+
+<section class="services" id="olahraga">
+    <div class="container">
+        <div class="section-title"><h2>Pilihan Cabang Olahraga</h2></div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><img src="futsal.jpg" alt="Futsal"></div>
+                <h3>Futsal</h3>
+                <p>Lapangan sintetis dengan lampu terang, cocok untuk latihan tim maupun main santai.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><img src="basket.jpg" alt="Basket"></div>
+                <h3>Basket</h3>
+                <p>Ring standar kompetisi dan kelas dasar dribble, passing, serta tembakan untuk pemula.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><img src="renang.jpg" alt="Renang"></div>
+                <h3>Renang</h3>
+                <p>Kolam bersih dengan kelas anak dan dewasa, didampingi pelatih dan penjaga kolam.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><img src="badminton.jpg" alt="Badminton"></div>
+                <h3>Badminton</h3>
+                <p>Empat lapangan dalam ruangan dengan lantai karpet yang aman untuk sendi.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><img src="yoga.jpg" alt="Yoga"></div>
+                <h3>Yoga</h3>
+                <p>Kelas pagi dan sore untuk melatih kelenturan, pernapasan, dan ketenangan pikiran.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><img src="gym.jpg" alt="Gym"></div>
+                <h3>Gym dan Kebugaran</h3>
+                <p>Alat latihan beban dan kardio lengkap, dengan program latihan sesuai targetmu.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="booking" id="daftar">
+    <div class="container">
+        <div class="section-title"><h2>Booking Lapangan atau Kelas</h2></div>
+        <div class="booking-grid">
+            <form class="booking-form" onsubmit="event.preventDefault(); alert('Terima kasih! Booking kamu sudah kami catat.');">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="tel" placeholder="Nomor Telepon" required>
+                <input type="email" placeholder="Email" required>
+                <select required>
+                    <option value="">Pilih cabang olahraga</option>
+                    <option>Futsal</option>
+                    <option>Basket</option>
+                    <option>Renang</option>
+                    <option>Badminton</option>
+                    <option>Yoga</option>
+                    <option>Gym dan Kebugaran</option>
+                </select>
+                <input type="date" required>
+                <button type="submit" class="btn-book">Booking Sekarang</button>
+            </form>
+            <iframe class="map" title="Lokasi GerakAktif" loading="lazy"
+                src="https://www.google.com/maps?q=Alun-Alun+Mojokerto&output=embed"></iframe>
+        </div>
+    </div>
+</section>
+
+
+<section class="pelatih" id="pelatih">
+    <div class="container">
+        <div class="section-title"><h2>Kenali Pelatih Kami</h2></div>
+        <div class="pelatih-grid">
+            <div class="pelatih-card">
+                <div class="foto"><img src="pelatih futsal.jpg" alt="Pelatih futsal"></div>
+                <h3>Rizky Ridho</h3>
+                <p>Pelatih Futsal</p>
+            </div>
+            <div class="pelatih-card">
+                <div class="foto"><img src="pelatih renang.jpg" alt="Pelatih renang"></div>
+                <h3>Zulkhifar</h3>
+                <p>Pelatih Renang</p>
+            </div>
+            <div class="pelatih-card">
+                <div class="foto"><img src="pelatih basket.jpg" alt="Instruktur yoga"></div>
+                <h3>Rian</h3>
+                <p>Pelatih Basket</p>
+            </div>
+            <div class="pelatih-card">
+                <div class="foto"><img src="pelatih badminton.jpg" alt="Pelatih gym"></div>
+                <h3>Bagas Saputra</h3>
+                <p>Pelatih Badminton</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="testimoni" id="testimoni">
+    <div class="container">
+        <div class="section-title"><h2>Kata Anggota Kami</h2></div>
+        <div class="testi-grid">
+            <div class="testi-card">
+                <p>Lapangannya bersih dan jadwalnya mudah dibooking. Tim futsal kantor kami sekarang rutin main tiap Jumat.</p>
+                <h4>Michael</h4>
+                <span>Anggota futsal</span>
+            </div>
+            <div class="testi-card">
+                <p>Pelatih renangnya sabar. Dalam sebulan anak saya sudah berani berenang tanpa pelampung.</p>
+                <h4>yuyun</h4>
+                <span>Orang tua murid renang</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer" id="kontak">
+    <div class="footer-container">
+        <div class="footer-column contact">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-item"><span>Lokasi di Mojokerto</span></div>
+            <div class="contact-item"><span>WA 085704635510</span></div>
+            <div class="contact-item"><span>GerakAktif@gmail.com</span></div>
+        </div>
+        <div class="footer-column about">
+            <h2>GerakAktif</h2>
+            <div class="deskripsi-footer"><span>Pusat Olahraga Kota Mojokerto</span></div>
+        </div>
+        <div class="footer-column about">
+            <h2>Jam Buka</h2>
+            <div class="deskripsi-footer">
+                <span>Setiap hari</span><br><span>06.00 - 22.00</span>
+            </div>
+        </div>
+    </div>
+    <div class="reserved"><span>© 2026 All Rights Reserved By Muhamad Azidan Purwanto</span></div>
+</footer>
+
+
+<a href="https://wa.me/+6285704635510" class="wa-float" target="_blank" aria-label="Chat WhatsApp">Chat WA</a>
+
+</body>
+</html>
